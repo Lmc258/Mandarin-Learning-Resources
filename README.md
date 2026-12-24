@@ -13,6 +13,7 @@ Free tools, links, and resources for learning **Simplified Mandarin Chinese**.
 | Mandarin Frequency List 1–1000 | Word List | The 1,000 most common Mandarin words | [Wiktionary](https://en.wiktionary.org/wiki/Appendix:Mandarin_Frequency_lists/1-1000) |
 | Pleco | Dictionary App | Characters, Pinyin, definitions, stroke order, and example sentences | [pleco.com](https://www.pleco.com) |
 | Claude / ChatGPT | AI Tool | Translation, sentence correction, and practice prompts | [claude.ai](https://claude.ai) / [chatgpt.com](https://chatgpt.com) |
+| Ready Chinese | Web Tools & Games | Free, zero-login browser games, 4-tone Pinyin audio chart, graded stories, HSK vocabulary, and printable stroke-order writing sheets | [readychinese.com](https://readychinese.com) |
 
 ## 🟢 Beginner
 
